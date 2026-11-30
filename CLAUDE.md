@@ -152,6 +152,9 @@ last, as each increment lands.
   phone. Frontend only.
 - **Increment 31 (2026-11-25), tab row fills the width (TR-067):** `src/shared/d/ScrollTabs.tsx` tabs grow to share
   the row when they fit (Explore's News / Events / ...). Walked on the phone. Frontend only.
+- **Increment 32 (2026-11-30), logo icon removed from the top bar and the menu:** the app icon beside "Comlinkr"
+  is gone from the top bar (`components/AppHeader.tsx`) and from the menu sheet (`components/HamburgerMenu.tsx`);
+  the "Comlinkr" word stays, centred. The icon stays on the login and sign-up screens. Frontend only.
 
 ## Building and testing
 

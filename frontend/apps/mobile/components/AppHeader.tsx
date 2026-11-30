@@ -8,7 +8,6 @@ import { palette } from "../src/theme/palette";
 import React, { useState } from "react";
 import { View, Text, Pressable, StyleSheet } from "react-native";
 import { useRouter } from "expo-router";
-import { Image } from "expo-image";
 import { Ionicons } from "@expo/vector-icons";
 import Animated, { interpolate, useAnimatedStyle, type SharedValue } from "react-native-reanimated";
 import { useQuery } from "@tanstack/react-query";
@@ -71,7 +70,6 @@ export default function AppHeader({ title, scrollY }: { title?: string; scrollY?
         </Pressable>
 
         <Animated.View pointerEvents="none" style={[s.titleWrap, s.brandRow, brandStyle]}>
-          <Image source={require("../assets/images/brand/app_icon_1024.png")} style={s.brandIcon} contentFit="contain" />
           <Text style={[display(800), { fontSize: 20, color: tc.textPrimary, letterSpacing: -0.6 }]}>ComLinkr</Text>
         </Animated.View>
 
@@ -105,7 +103,6 @@ const s = StyleSheet.create({
   avImg: { width: 34, height: 34, borderRadius: 17, alignItems: "center", justifyContent: "center" },
   titleWrap: { position: "absolute", left: 64, right: 104, alignItems: "center" },
   brandRow: { flexDirection: "row", justifyContent: "center", gap: 8 },
-  brandIcon: { width: 28, height: 28, borderRadius: 8 },
   right: { marginLeft: "auto", flexDirection: "row", gap: 2 },
   ib: { width: 42, height: 42, borderRadius: 14, alignItems: "center", justifyContent: "center" },
   dot: { position: "absolute", top: 9, right: 9, width: 9, height: 9, borderRadius: 5, backgroundColor: palette.red500, borderWidth: 2 },
